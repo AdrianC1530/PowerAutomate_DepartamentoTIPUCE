@@ -1,31 +1,57 @@
-# Power Automate Lab Manager
+# Gestión de Laboratorios - Power Automate ⚡
 
-Este repositorio contiene el flujo de trabajo automatizado para la gestión de laboratorios del Departamento TI PUCE.
+Este es un sistema automatizado para la gestión y orquestación de los laboratorios del Departamento TI PUCE, construido sobre la plataforma de Microsoft Power Automate. Optimiza procesos administrativos integrándose directamente con bases de datos en Excel.
 
-## Descripción
+## ✨ Características
 
-El proyecto utiliza **Power Automate** para orquestar procesos de gestión de laboratorios, integrándose con una base de datos en Excel.
+- **Automatización de Procesos**: Ejecución de tareas repetitivas de gestión de laboratorios sin intervención manual constante.
+- **Integración con Excel**: Lectura y escritura de datos en tiempo real sobre el archivo maestro de laboratorios.
+- **Flujo Robusto**: Manejo de excepciones y lógica condicional para asegurar la integridad de los datos.
+- **Reportes Visuales**: Generación de evidencia de ejecución.
 
-### Contenido del Repositorio
+## 🛠️ Tecnologías Utilizadas
 
-- **LabManagerFlow_20251125135405.zip**: Archivo exportado del flujo de Power Automate.
-- **DB_Laboratorios_Produccion.xlsx**: Archivo de Excel que actúa como base de datos para los laboratorios en producción.
+- **Plataforma**: Microsoft Power Automate.
+- **Base de Datos**: Microsoft Excel (Formato `.xlsx`).
+- **Control de Versiones**: Git & GitHub.
 
-## Capturas de Pantalla
+## ⚙️ Instalación y Configuración
 
-A continuación se muestra el funcionamiento y estructura del flujo:
+Sigue estos pasos para implementar el flujo en tu entorno:
 
-![Vista General 1](Captura%20de%20pantalla%202025-11-25%20085620.png)
+1.  **Clonar el repositorio**:
+    ```bash
+    git clone https://github.com/AdrianC1530/PowerAutomate_DepartamentoTIPUCE.git
+    ```
 
-![Detalle del Flujo](Captura%20de%20pantalla%202025-11-25%20085655.png)
+2.  **Importar el Flujo**:
+    - Abre Power Automate.
+    - Importa el archivo `LabManagerFlow_20251125135405.zip` incluido en este repositorio.
+
+3.  **Configurar la Base de Datos**:
+    - Ubica el archivo `DB_Laboratorios_Produccion.xlsx` en una ruta local conocida o en OneDrive/SharePoint.
+    - **Importante**: Abre el flujo importado en modo edición y actualiza las acciones de Excel para que apunten a la nueva ruta donde guardaste el archivo `.xlsx`.
+
+4.  **Ejecutar**:
+    - Realiza una prueba de ejecución para validar la conexión y el funcionamiento correcto.
+
+## 📸 Capturas de Pantalla
+
+Visualización del funcionamiento y estructura del flujo:
+
+| Vista General | Detalle del Flujo |
+|:---:|:---:|
+| ![Vista General](Captura%20de%20pantalla%202025-11-25%20085620.png) | ![Detalle](Captura%20de%20pantalla%202025-11-25%20085655.png) |
+
+**Ejecución en Progreso:**
 
 ![Ejecución](Captura%20de%20pantalla%202025-11-25%20090856.png)
 
-## Instrucciones de Uso
+## 📂 Estructura del Proyecto
 
-1. Importar el archivo `.zip` en Power Automate.
-2. Asegurarse de que el archivo Excel `DB_Laboratorios_Produccion.xlsx` esté ubicado en la ruta accesible configurada en el flujo (o actualizar la conexión en el flujo importado).
-3. Ejecutar el flujo para validar la conexión y el funcionamiento.
+- `LabManagerFlow_20251125135405.zip`: **Core**. El paquete exportado del flujo de automatización.
+- `DB_Laboratorios_Produccion.xlsx`: **Data**. Archivo maestro que contiene la información de los laboratorios.
+- `Captura de pantalla...`: **Evidencia**. Imágenes de referencia del funcionamiento.
 
 ---
-Departamento TI PUCE
+Desarrollado con ❤️ para el Departamento TI PUCE.
