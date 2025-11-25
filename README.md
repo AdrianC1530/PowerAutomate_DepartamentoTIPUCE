@@ -2,12 +2,14 @@
 
 Este es un sistema automatizado para la gestión y orquestación de los laboratorios del Departamento TI PUCE, construido sobre la plataforma de Microsoft Power Automate. Optimiza procesos administrativos integrándose directamente con bases de datos en Excel.
 
-## ✨ Características
+## 📋 Características
 
-- **Automatización de Procesos**: Ejecución de tareas repetitivas de gestión de laboratorios sin intervención manual constante.
-- **Integración con Excel**: Lectura y escritura de datos en tiempo real sobre el archivo maestro de laboratorios.
-- **Flujo Robusto**: Manejo de excepciones y lógica condicional para asegurar la integridad de los datos.
-- **Reportes Visuales**: Generación de evidencia de ejecución.
+- **Validación de Conflictos**: Algoritmo capaz de detectar solapamientos de horarios (ej. intentar reservar de 10:00 a 12:00 si ya existe una reserva de 09:00 a 11:00).
+- **Gestión de Base de Datos**: Integración con Excel Online (OneDrive) como backend.
+- **Notificaciones Inteligentes**:
+    - ✅ **Éxito**: Envío de correo electrónico con detalles de la reserva.
+    - ❌ **Fallo**: Notificación inmediata con lista dinámica de horarios ocupados ese día.
+- **Cálculo Automático**: Determinación de hora de salida basada en la duración de la clase.
 
 ## 🛠️ Tecnologías Utilizadas
 
